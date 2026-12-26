@@ -1,0 +1,4 @@
+Square root, gradient, Hessian, mixed traces and barrier correction verified.
+Sphere curvature times sqrt(y) at most 496/225 correction at least 11/4
+Uncorrected sphere barrier rejected.
+64 exact flat-edge scales match power two and reject power three.
