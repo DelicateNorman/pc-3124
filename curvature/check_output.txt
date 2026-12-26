@@ -1,0 +1,7 @@
+Curvature profile, vanishing order and moment balance verified. Two changes rejected.
+Ball formula solves the Poisson equation, with zero flux off the pole. Reversing the quadratic term fails.
+Flux of Poisson approximants equals -4 pi/3.
+96 volume -0.161251005606 boundary -0.161251005514 parts -0.161251005514
+192 volume -0.161251005514 boundary -0.161251005514 parts -0.161251005514
+288 volume -0.161251005514 boundary -0.161251005514 parts -0.161251005514
+Opposite sign and doubled stress rejected.
