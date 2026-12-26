@@ -1,0 +1,4 @@
+Paired translation identities 625
+Normalized positive-trace penalties 1/2 3/2
+Altered coefficient pairs rejected 4
+Sphere bisectors and orientation 600

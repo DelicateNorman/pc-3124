@@ -1,0 +1,26 @@
+{"timestamp": "2026-12-26T15:35:26.274Z", "action": "Checked the prior proof of support localization and small-window variation."}
+{"timestamp": "2026-12-26T15:36:49.859Z", "action": "Completed independent verification of the small-window estimates and the support convention."}
+{"timestamp": "2026-12-26T15:37:04.425Z", "action": "Looked at prescribed-window asymptotics and the distinction between prescribed and optimizing shapes."}
+{"timestamp": "2026-12-26T15:39:05.384Z", "action": "Rechecked the saturation and gradient energy estimates for compact area intervals."}
+{"timestamp": "2026-12-26T15:39:28.190Z", "action": "Checked prior PC-3124 submissions and the exact problem card."}
+{"timestamp": "2026-12-26T15:40:10.260Z", "action": "Retrieved Savin and Valdinoci on ordered minimizers."}
+{"timestamp": "2026-12-26T15:40:20.328Z", "action": "Compared their thin one-phase application with the growth estimate needed here."}
+{"timestamp": "2026-12-26T15:41:10.250Z", "action": "Wrote the window-scale proof via reflection ordering and the capacity lower bound."}
+{"timestamp": "2026-12-26T15:42:52.822Z", "action": "Derived the compensating flow and the shell comparison for microscopic limits."}
+{"timestamp": "2026-12-26T15:43:39.430Z", "action": "Wrote the logarithmic translation test, gap contradiction and compact separation proof."}
+{"timestamp": "2026-12-26T15:45:25.100Z", "action": "Reviewed the first version and clarified the minimum and maximum competitors."}
+{"timestamp": "2026-12-26T15:46:53.485Z", "action": "Derived the near-full Dirichlet estimates and the area correction at insulating patches."}
+{"timestamp": "2026-12-26T15:47:56.122Z", "action": "Completed concentration by a two-cutoff split and extended the gap argument to both endpoints."}
+{"timestamp": "2026-12-26T15:48:12.132Z", "action": "Combined the theorems and rendered the ten-page draft."}
+{"timestamp": "2026-12-26T15:48:43.514Z", "action": "Retrieved both prior proofs at the exact pinned revisions and compared digests."}
+{"timestamp": "2026-12-26T15:49:14.894Z", "action": "Checked the current submission form and the original Oberwolfach problem."}
+{"timestamp": "2026-12-26T15:49:38.719Z", "action": "Verified paired translations on 625 rational inputs and rejected four altered penalty pairs."}
+{"timestamp": "2026-12-26T15:50:05.862Z", "action": "Added the interior scaled equation and clarified the range of the area estimates."}
+{"timestamp": "2026-12-26T15:50:12.821Z", "action": "Corrected equation typesetting and rebuilt the PDF."}
+{"timestamp": "2026-12-26T15:50:31.404Z", "action": "Checked the final equation in the PDF and reopened the public problem card."}
+{"timestamp": "2026-12-26T15:53:35.051Z", "action": "Recorded independent verification, negative controls and the limits of the result."}
+{"timestamp": "2026-12-26T15:56:09.180Z", "action": "Rechecked the original statement and the known sphere case before considering smooth perturbations."}
+{"timestamp": "2026-12-26T15:58:31.889Z", "action": "Added uniform estimates for sequences of rooms and the sphere polarization proof."}
+{"timestamp": "2026-12-26T15:58:58.802Z", "action": "Read the rendered stability argument and compared its assumptions with the endpoint version."}
+{"timestamp": "2026-12-26T15:59:37.386Z", "action": "Checked 600 exact sphere reflection identities and verified the scaling of the two coefficients."}
+{"timestamp": "2026-12-26T15:59:44.729Z", "action": "Clarified the order of finite cell selection, choice of representatives and cutoff radius after independent checks."}
